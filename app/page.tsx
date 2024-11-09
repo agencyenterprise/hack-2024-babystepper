@@ -127,7 +127,7 @@ export default function Home() {
                 <div className="flex justify-center pt-4">
                   <button
                     onClick={handleCopy}
-                    className="inline-flex items-center px-4 py-2 text-sm font-medium text-[var(--color-text-secondary)] bg-white border border-[var(--color-border)] rounded-lg hover:bg-[var(--color-hover)] transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--color-accent)]"
+                    className="inline-flex items-center px-4 py-2 text-sm font-medium text-[var(--color-text-secondary)] bg-white border border-[var(--color-border)] rounded-[9999px] hover:bg-[var(--color-hover)] transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--color-accent)]"
                   >
                     {isCopied ? (
                       <>
